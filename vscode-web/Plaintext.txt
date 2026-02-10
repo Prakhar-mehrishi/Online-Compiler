@@ -1,0 +1,15 @@
+vscode-web/
+├── package.json
+├── public/
+│   └── index.html
+└── src/
+    ├── components/
+    │   ├── Layout.jsx
+    │   ├── Sidebar.jsx
+    │   ├── EditorArea.jsx
+    │   ├── ActivityBar.jsx
+    │   └── StatusBar.jsx
+    ├── styles/
+    │   └── main.css
+    ├── App.jsx
+    └── index.js
